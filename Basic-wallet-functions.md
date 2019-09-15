@@ -31,4 +31,7 @@ This is useful for receiving payments from more than one sender and helps you ke
 
 To obtain the deposit address, simply click on “Request Payment” and you’ll see a popup dialog show up with your ESTX wallet deposit address. Here you can receive coins from your exchange or from other users. 
 
+### ## **Transactions**
+Here you can see both incoming and outgoing transactions, shows every historical transactions.
 
+![4](https://user-images.githubusercontent.com/54795179/64919317-fcaead00-d7b1-11e9-8580-dc0fc179c000.png)
