@@ -5,7 +5,7 @@ On the left side of the wallet, we can find basic wallet functionality such as:
 **Transactions **(This is a more detailed and full historical set of transactions)
 
 
-**Send Menu**
+### ## **Send Menu**
 
 On the send menu, we have different functions, all are quite basic to learn and use.
 
