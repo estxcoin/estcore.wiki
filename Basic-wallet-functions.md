@@ -21,7 +21,7 @@ Once all fields are covered, we can click on the “Send” button and the ESTX 
 
 
 
-### **Receive**
+### ##  **Receive**
 Here we can display our ESTX wallet address and even generate new ones!
 
 This is useful for receiving payments from more than one sender and helps you keep track of each transaction.
