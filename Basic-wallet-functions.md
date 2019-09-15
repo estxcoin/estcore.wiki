@@ -35,3 +35,18 @@ To obtain the deposit address, simply click on “Request Payment” and you’l
 Here you can see both incoming and outgoing transactions, shows every historical transactions.
 
 ![4](https://user-images.githubusercontent.com/54795179/64919317-fcaead00-d7b1-11e9-8580-dc0fc179c000.png)
+
+### ## **Wallet Encryption**
+First, let’s encrypt this wallet before making the backup, this will allow the backup to be encrypted as well. 
+Go to settings -> Encrypt wallet.
+
+
+![5](https://user-images.githubusercontent.com/54795179/64919335-47c8c000-d7b2-11e9-8f80-ab7df45ccf77.png)
+
+![6](https://user-images.githubusercontent.com/54795179/64919358-90807900-d7b2-11e9-8fbd-715f8b9f4c12.png)
+
+Next, let’s enter the password for this wallet, please remember this password because without it you’ll lose access to your ESTX.
+
+![7](https://user-images.githubusercontent.com/54795179/64919385-c02f8100-d7b2-11e9-8498-eb5e9fde710b.png)
+Lastly, we get a warning reminding us to save/remember this passphrase as there's no way to recover your Qtum without it
+
