@@ -48,5 +48,10 @@ Go to settings -> Encrypt wallet.
 Next, let’s enter the password for this wallet, please remember this password because without it you’ll lose access to your ESTX.
 
 ![7](https://user-images.githubusercontent.com/54795179/64919385-c02f8100-d7b2-11e9-8498-eb5e9fde710b.png)
-Lastly, we get a warning reminding us to save/remember this passphrase as there's no way to recover your Qtum without it
 
+Lastly, we get a warning reminding us to save/remember this passphrase as there's no way to recover your ESTX without it
+
+
+![8](https://user-images.githubusercontent.com/54795179/64919428-2caa8000-d7b3-11e9-8188-02b6c29a2920.png)
+
+NOTE: the wallet doesn't restart after encrypting. After you see the above message, the wallet is already encrypted and ready to use.
