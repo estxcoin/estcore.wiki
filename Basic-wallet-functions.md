@@ -55,3 +55,22 @@ Lastly, we get a warning reminding us to save/remember this passphrase as there'
 ![8](https://user-images.githubusercontent.com/54795179/64919428-2caa8000-d7b3-11e9-8188-02b6c29a2920.png)
 
 NOTE: the wallet doesn't restart after encrypting. After you see the above message, the wallet is already encrypted and ready to use.
+
+
+### ## **Unlock Wallet**
+
+
+![9](https://user-images.githubusercontent.com/54795179/64919456-988ce880-d7b3-11e9-846b-b5aa03962f56.png)
+
+![10](https://user-images.githubusercontent.com/54795179/64919471-cd993b00-d7b3-11e9-81ea-063482b34309.png)
+
+### ## **Wallet Backup**
+It's recommended to make the backup after encrypting the wallet.
+
+![11](https://user-images.githubusercontent.com/54795179/64919488-00dbca00-d7b4-11e9-88a6-ec51aa1296ca.png)
+
+To access the backup option, we go into File/Backup Wallet and then we enter route and name.
+
+After the backup’s name is entered and we’ve verified the route where the wallet is being saved to, we can click on save. Now we’ve successfully backed up our wallet.
+
+
