@@ -11,7 +11,9 @@ In order to connect to ESTX network and have your wallet updated with latest blo
 ![17](https://user-images.githubusercontent.com/54795179/64919950-1f44c400-d7ba-11e9-982d-2967212c52a9.png)
 
 ### ## **Enter addnodes:**
-After your config file is open add following details in the file then save, close the wallet and reopen wallet
+After your config file is open add following details in the file then save, close the wallet, and reopen wallet.
+
+
 rpcuser=two
 
 rpcpassword=three
