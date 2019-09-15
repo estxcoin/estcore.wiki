@@ -3,8 +3,6 @@
 - [[ESTX QT Wallet Tutorial]]
     - [[My Wallet]]
     - [[Basic wallet functions]]
-    - [[Send Menu]]
-    - [[Receive]]
     - [[Transactions]]
     - [[Wallet Encryption]]
     - [[Unlock Wallet]]
