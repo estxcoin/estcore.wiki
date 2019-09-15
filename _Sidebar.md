@@ -2,7 +2,6 @@
 - [[Home]]
 - [[ESTX QT Wallet Tutorial]]
     - [[My Wallet]]
-    - [[Balances]]
     - [[Basic wallet functions]]
     - [[Send Menu]]
     - [[Receive]]
