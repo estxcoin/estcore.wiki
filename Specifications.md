@@ -11,17 +11,31 @@ Our Research & Development Teams bring Step-by-Step Guidance about setting up Es
 ### ## **Specifications of EstCoin**
 
 EstCoin POS algorithm gives network stability and 51% network attacks protection.
-Coin Name: EstCoin
-Ticker: ESTX
-Max supply: 21,000,000
-Block size: 120 sec
-Algorithm: Proof of Stake
-Block reward: 4 ESTX
-Confirmations for mined block: 501
-Confirmations for transactions: 10
-Halving structure:
-Block 1 to 475600 = 4 ESTX
-Block 475601 to 1043999 = 2 ESTX
-Block 1044000 to 1562398 = 1 ESTX
-Block 1562399 to 2782600 = 0.5 ESTX
-Block 2782601 and above= 0.25 ESTX
+
+**Coin Name: EstCoin**
+
+**Ticker: ESTX**
+
+**Max supply: 21,000,000**
+
+**Block size: 120 sec**
+
+**Algorithm: Proof of Stake**
+
+**Block reward: 4 ESTX**
+
+**Confirmations for mined block: 501**
+
+**Confirmations for transactions: 10**
+
+**Halving structure:**
+
+**Block 1 to 475600 = 4 ESTX**
+
+**Block 475601 to 1043999 = 2 ESTX**
+
+**Block 1044000 to 1562398 = 1 ESTX**
+
+**Block 1562399 to 2782600 = 0.5 ESTX**
+
+**Block 2782601 and above= 0.25 ESTX**
