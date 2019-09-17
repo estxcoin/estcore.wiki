@@ -1,4 +1,5 @@
 - [[My Wallet]]
+- [[Specifications]]
 - [[Basic wallet functions]]
 - [[Staking]]
 - [[Update configuration file]]
