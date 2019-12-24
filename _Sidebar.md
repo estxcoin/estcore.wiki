@@ -5,5 +5,6 @@
 - [[Update configuration file]]
 - [[Access the console tab]]
 - [[SRC Token]]
+- [[SRCToken.sol]]
 
     
