@@ -48,4 +48,4 @@ Open https://ethereum.github.io/browser-solidity/ in your browser.
 
 Click the “+” button on the top-right side，create new files SafeMath.sol and SRC20Token.sol, copy & paste your code here.
 
-![113](https://user-images.githubusercontent.com/54795179/71425119-eada8100-26a1-11ea-864c-ce1ec77616f3.png)
+![113](https://user-images.githubusercontent.com/54795179/71425140-1fe6d380-26a2-11ea-82b3-3f05580797d8.png)
