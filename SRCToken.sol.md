@@ -5,7 +5,7 @@
     /**
     QRC20Token Standard Token implementation
     */
-contract QRC20Token is SafeMath {
+    contract QRC20Token is SafeMath {
     string public constant standard = 'Token 0.1';
     uint8 public constant decimals = 8; // it's recommended to set decimals to 8 in QTUM
 
