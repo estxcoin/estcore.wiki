@@ -37,6 +37,15 @@ In ,[SRC20token.sol](https://github.com/estxcoin/estcore/wiki/SRCToken.sol)、ch
 Download the latest estxCore wallet from https://github.com/estxcoin/resources/releases.
 
 Once finish，you should withdraw some ESTX coins to your wallet to pay for the gas fee.
+
 Click Request payment to get your receive address.
 
 ![112](https://user-images.githubusercontent.com/54795179/71424912-b5349880-269f-11ea-8cc8-1bcc4d809996.png)
+
+# Compile the code
+
+Open https://ethereum.github.io/browser-solidity/ in your browser.
+
+Click the “+” button on the top-right side，create new files SafeMath.sol and SRC20Token.sol, copy & paste your code here.
+
+
