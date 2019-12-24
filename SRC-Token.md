@@ -3,7 +3,9 @@ SRC20 is the implementation of a standard API for tokens within smart contracts 
 Methods and Events：
 
 `function name() constant returns (string name)`
+
 `function symbol() constant returns (string symbol)`
+
 `function decimals() constant returns (uint8 decimals)`
 `function totalSupply() constant returns (uint256 totalSupply)`
 `function balanceOf(address _owner) constant returns (uint256 balance)`
