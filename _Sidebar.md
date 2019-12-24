@@ -4,5 +4,6 @@
 - [[Staking]]
 - [[Update configuration file]]
 - [[Access the console tab]]
+- [[SRC Token]]
 
     
