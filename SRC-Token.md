@@ -1,5 +1,6 @@
 # About SRC20
 SRC20 is the implementation of a standard API for tokens within smart contracts on ESTX，basically it is the same as ERC20.
+
 Methods and Events：
 
 `function name() constant returns (string name)`
