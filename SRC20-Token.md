@@ -38,3 +38,5 @@ Download the latest estxCore wallet from https://github.com/estxcoin/resources/r
 
 Once finish，you should withdraw some ESTX coins to your wallet to pay for the gas fee.
 Click Request payment to get your receive address.
+
+![112](https://user-images.githubusercontent.com/54795179/71424912-b5349880-269f-11ea-8cc8-1bcc4d809996.png)
