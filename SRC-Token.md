@@ -23,3 +23,8 @@ Methods and Events：
 `event Transfer(address indexed _from, address indexed _to, uint256 _value)`
 
 `event Approval(address indexed _owner, address indexed _spender, uint256 _value)`
+
+# Implementation
+One example offeres：SRC20Token, you can use this code to publish your token on ESTX.
+
+In SRC20Token.sol, change name、symbol and totalSupply to your own preference.
