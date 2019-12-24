@@ -49,3 +49,35 @@ Open https://ethereum.github.io/browser-solidity/ in your browser.
 Click the “+” button on the top-right side，create new files SafeMath.sol and SRC20Token.sol, copy & paste your code here.
 
 ![113](https://user-images.githubusercontent.com/54795179/71425140-1fe6d380-26a2-11ea-82b3-3f05580797d8.png)
+
+Click “detail” on the right side, copy the save BYTECODE。
+
+![114](https://user-images.githubusercontent.com/54795179/71425170-63414200-26a2-11ea-98a0-b7b923cd59e2.png)
+
+# Create contract
+
+Open ESTX Core wallet, go to “Smart Contracts” =》 “Create”, paste the BYTECODE.
+
+![115](https://user-images.githubusercontent.com/54795179/71425269-1dd14480-26a3-11ea-8520-bd224b9fec75.png)
+
+Click “Create” button, save the SenderAddress and ContractAddress for future using.
+
+![115](https://user-images.githubusercontent.com/54795179/71425269-1dd14480-26a3-11ea-8520-bd224b9fec75.png)
+
+Wait some time until the transaction get confirmed, and the contract is created successfully.
+
+# Wallet usage
+
+In ESTX Core wallet, go to “SRC Token” page and click “Add Token” button, input your SenderAddress, and choose SenderAddress as your Token Address, click “Confirm” button to get this done.
+
+![116](https://user-images.githubusercontent.com/54795179/71425319-c089c300-26a3-11ea-9361-be50ac63ecc2.png)
+
+If you cannot find the SenderAddress in the Token Address combobox, please send some ESTX coins to the SenderAddress and try again.
+
+# Receive and send tokens
+
+In “SRC Token” page, click to choose your token，the you can click the “Send” and “Receive” button below to receive and send tokens.
+
+# IMPORTANT to know
+
+A small amount of ESTX coins is needed to pay for the token sending gas fee, please ensure you have enough ESTX in the token binding address.
