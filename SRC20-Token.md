@@ -29,3 +29,5 @@ Methods and Events：
 One example offeres：SRC20Token, you can use this code to publish your token on ESTX.
 
 In ,[SRC20token.sol](https://github.com/estxcoin/estcore/wiki/SRCToken.sol)、change name、symbol and total supply to your own preference.
+
+![](https://ibb.co/9cNNt75)
