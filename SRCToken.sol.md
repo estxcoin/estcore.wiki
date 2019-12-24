@@ -76,4 +76,3 @@
         revert();
     }
 }
-© 2019 GitHub, Inc.
