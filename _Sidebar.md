@@ -4,7 +4,7 @@
 - [[Staking]]
 - [[Update configuration file]]
 - [[Access the console tab]]
-- [[SRC Token]]
+- [[SRC20 Token]]
 - [[SRCToken.sol]]
 
     
